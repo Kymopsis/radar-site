@@ -1,25 +1,40 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kymopsis Radar Base · Kymopsis Radar Base</title>
+<title>雷达指南与浏览器工具 · Kymopsis</title>
+<meta name="description" content="Kymopsis 雷达开发套件的指南和浏览器工具：60 GHz Radar Base 与 80 GHz 雷达液位计。在浏览器里运行，不用云端。"><link rel="canonical" href="https://radar.kymopsis.com/zh-CN/index.html">
 <link rel="icon" href="../favicon.png"><link rel="stylesheet" href="../site.css">
-<link rel="alternate" hreflang="en" href="../en/index.html"><link rel="alternate" hreflang="zh-CN" href="../zh-CN/index.html"><link rel="alternate" hreflang="zh-TW" href="../zh-TW/index.html"><link rel="alternate" hreflang="ja" href="../ja/index.html"><link rel="alternate" hreflang="ko" href="../ko/index.html"><link rel="alternate" hreflang="de" href="../de/index.html"><link rel="alternate" hreflang="fr" href="../fr/index.html"><link rel="alternate" hreflang="es" href="../es/index.html"><link rel="alternate" hreflang="pt" href="../pt/index.html"><link rel="alternate" hreflang="it" href="../it/index.html"><link rel="alternate" hreflang="ru" href="../ru/index.html">
+<link rel="alternate" hreflang="en" href="https://radar.kymopsis.com/"><link rel="alternate" hreflang="zh-CN" href="https://radar.kymopsis.com/zh-CN/index.html"><link rel="alternate" hreflang="zh-TW" href="https://radar.kymopsis.com/zh-TW/index.html"><link rel="alternate" hreflang="ja" href="https://radar.kymopsis.com/ja/index.html"><link rel="alternate" hreflang="ko" href="https://radar.kymopsis.com/ko/index.html"><link rel="alternate" hreflang="de" href="https://radar.kymopsis.com/de/index.html"><link rel="alternate" hreflang="fr" href="https://radar.kymopsis.com/fr/index.html"><link rel="alternate" hreflang="es" href="https://radar.kymopsis.com/es/index.html"><link rel="alternate" hreflang="pt" href="https://radar.kymopsis.com/pt/index.html"><link rel="alternate" hreflang="it" href="https://radar.kymopsis.com/it/index.html"><link rel="alternate" hreflang="ru" href="https://radar.kymopsis.com/ru/index.html"><link rel="alternate" hreflang="x-default" href="https://radar.kymopsis.com/">
 </head><body>
-<header class="top"><div class="in"><a class="brand" href="index.html"><img src="../logo.svg" alt="Kymopsis"><span>Radar Base</span></a>
-<div class="sp"></div><a class="btn pri" href="../">打开应用</a>
-<select class="lang" aria-label="Language" onchange="location.href='../'+this.value+'/index.html'"><option value="en">English</option><option value="zh-CN" selected>简体中文</option><option value="zh-TW">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ru">Русский</option></select></div></header>
-<div class="wrap"><nav class="side"><a href="index.html" class=on>概览</a><div class="ng"><div class="nh">开始</div><a href="getting-started.html">快速上手</a></div><div class="ng"><div class="nh">连接</div><a href="usb.html">浏览器中使用 USB</a><a href="wifi.html">家庭 Wi-Fi</a><a href="hotspot.html">热点备用</a></div><div class="ng"><div class="nh">智能家居</div><a href="home-assistant.html">Home Assistant</a><a href="esphome.html">ESPHome</a></div><div class="ng"><div class="nh">开发</div><a href="raw-data.html">原始数据</a><a href="json-api.html">JSON 与 API</a><a href="devkit-flashing.html">开发套件写入</a><a href="downloads.html">下载</a></div><div class="ng"><div class="nh">帮助</div><a href="faq.html">常见问题</a></div></nav>
-<main><h1 id="radar-base">Radar Base</h1>
+<header class="top"><div class="in"><a class="brand" href="index.html"><img src="../logo.svg" alt="Kymopsis"><span>雷达指南与工具</span></a>
+<nav class="tnav"><a href="index.html" class=on>指南</a><a href="/app/">Radar Base 应用</a><a href="/level/">液位计工具</a></nav><div class="sp"></div>
+<select class="lang" aria-label="Language" onchange="try{localStorage.setItem('kym.lang',this.value)}catch(e){}location.href='../'+this.value+'/index.html'"><option value="en">English</option><option value="zh-CN" selected>简体中文</option><option value="zh-TW">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ru">Русский</option></select></div></header>
+<div class="wrap"><button class="tocbtn" type="button" onclick="document.body.classList.toggle('tocopen')">目录</button>
+<nav class="side"><a href="index.html" class=on>概览</a><div class="ps">80 GHz 液位计</div><div class="ng"><a href="level-sensor.html">液位计指南</a><a href="level-tool.html">使用液位计工具</a></div><div class="ps">60 GHz Radar Base</div><div class="ng"><div class="nh">开始</div><a href="getting-started.html">快速上手</a></div><div class="ng"><div class="nh">连接</div><a href="usb.html">浏览器中使用 USB</a><a href="wifi.html">家庭 Wi-Fi</a><a href="hotspot.html">热点备用</a></div><div class="ng"><div class="nh">智能家居</div><a href="home-assistant.html">Home Assistant</a><a href="esphome.html">ESPHome</a></div><div class="ng"><div class="nh">开发</div><a href="raw-data.html">原始数据</a><a href="json-api.html">JSON 与 API</a><a href="devkit-flashing.html">开发套件写入</a><a href="downloads.html">下载</a></div><div class="ng"><div class="nh">帮助</div><a href="faq.html">常见问题</a></div></nav>
+<main><h1 id="雷达指南与浏览器工具">雷达指南与浏览器工具</h1>
+<p>Kymopsis 雷达开发套件的上手指南和浏览器工具：<strong>80 GHz 雷达液位计</strong>和 <strong>60 GHz Radar Base</strong>（人体存在、手势、呼吸）。一切都在你的浏览器或你自己的网络里运行。</p>
+<h2 id="浏览器工具">浏览器工具</h2>
+<div class="cards">
+<a class="card" href="/level/"><b>液位计工具</b><span>通过 UART 或 RS-485 Modbus 读取 80 GHz 液位计的距离、回波曲线和设置。</span></a>
+<a class="card" href="/app/"><b>Radar Base 网页应用</b><span>通过 USB 连接 60 GHz Radar Base，一键安装开源固件，查看实时结果。</span></a>
+</div>
+<p class="note">两个工具都用 Web Serial：需要桌面版 Chrome 或 Edge。手机上可以阅读这些指南，或通过 Wi-Fi 打开 Radar Base 开发板。</p>
+<h2 id="80-ghz-雷达液位计">80 GHz 雷达液位计</h2>
+<p>76–81 GHz FMCW 雷达，非接触测量储罐、料仓、集水坑和井里的液体或固体料位，盲区 6 cm。液位固件是固定的；套件用于封闭储罐和容器内的液位测量。</p>
+<ul><li><strong>20 m 套件</strong>：雷达板 + 透镜天线罩，我们实测 ±2 mm，3.3 V UART（附 USB 转 TTL 模块）。</li><li><strong>60 m 整机</strong>：大透镜装在带显示屏的金属外壳里，±4 mm，RS-485 Modbus RTU 和 4–20 mA。</li><li><strong>60 m 开发者套件</strong>：同样的雷达板和大透镜，外壳自己 3D 打印。3.3 V UART。</li></ul>
+<div class="cards">
+<a class="card" href="level-sensor.html"><b>液位计指南</b><span>选哪个版本、UART 和 RS-485 接线、包装内容。</span></a>
+<a class="card" href="level-tool.html"><b>使用液位计工具</b><span>连接、设置量程、学习虚假回波、读取 Modbus、导出 CSV。</span></a>
+</div>
+<h2 id="60-ghz-radar-base">60 GHz Radar Base</h2>
 <p>Radar Base 把 60 GHz 毫米波雷达模块连接到你的电脑、手机和智能家居。 雷达工作由雷达自己的芯片完成；Radar Base 把雷达应用加载进去，把结果转成一种简单的 JSON 格式，并通过 USB 和 Wi-Fi 提供出来。</p>
 <div class="cards">
-<a class="card" href="getting-started.html"><b>运行现成的雷达应用</b><span>3D 人员位置、跌倒检测、呼吸和心率。无需编程。</span></a>
-<a class="card" href="usb.html"><b>通过 USB 在浏览器中使用</b><span>插上线，在 Chrome 或 Edge 中打开本站即可。无需 Wi-Fi。</span></a>
+<a class="card" href="getting-started.html"><b>快速上手</b><span>大约 15 分钟从开箱到实时结果：人体存在、手势、呼吸（实验性，非医疗用途）。</span></a>
+<a class="card" href="usb.html"><b>通过 USB 在浏览器中使用</b><span>插上线，在 Chrome 或 Edge 中打开网页应用即可。无需 Wi-Fi。</span></a>
 <a class="card" href="wifi.html"><b>接入家庭 Wi-Fi</b><span>在家里用任何手机或电脑访问 http://kymradar.local。</span></a>
+<a class="card" href="home-assistant.html"><b>Home Assistant 和 ESPHome</b><span>MQTT 自动发现，或使用 ESPHome 组件。</span></a>
 <a class="card" href="json-api.html"><b>开发自己的集成</b><span>在任何程序中通过 USB 或 WebSocket 以 JSON 读取结果。</span></a>
+<a class="card" href="downloads.html"><b>下载</b><span>Windows 版 Radar Studio、开源固件、源代码。</span></a>
 </div>
-<h2 id="已测试的硬件">已测试的硬件</h2>
-<div class="tw"><table><thead><tr><th>硬件</th><th>状态</th></tr></thead><tbody><tr><td>Kymopsis Radar Base 开发套件</td><td>已测试。开箱即用；已含板型配置</td></tr><tr><td>Kymopsis DIY 方案：ESP32-S3 开发板与载板上的 60 GHz 雷达模块，按<a href="getting-started.html">入门</a>接线</td><td>已测试。开箱即用；已含板型配置</td></tr><tr><td>其他开发板和雷达模块</td><td>未测试。请自行核对引脚分配和板型配置；应用随后会显示“未知板型，角度未校准”</td></tr></tbody></table></div>
-<h2 id="开放版与开发套件版">开放版与开发套件版</h2>
-<div class="tw"><table><thead><tr><th>功能</th><th>开放固件</th><th>开发套件固件</th></tr></thead><tbody><tr><td>从雷达内存运行雷达应用，实时视图</td><td>是</td><td>是</td></tr><tr><td>通过 USB 和 Wi-Fi 输出 JSON，11 种语言的网页应用</td><td>是</td><td>是</td></tr><tr><td>家庭 Wi-Fi、热点回退、Home Assistant（MQTT）</td><td>是</td><td>是</td></tr><tr><td>原始数据流、设置与自检</td><td>是</td><td>是</td></tr><tr><td>把应用写入雷达自身的闪存，并带备份</td><td>-</td><td>是</td></tr><tr><td>批量写入：PASS / FAIL、计数器、CSV 日志</td><td>-</td><td>是</td></tr><tr><td>出厂设置板型配置</td><td>-</td><td>是</td></tr></tbody></table></div>
-<h2 id="整体结构">整体结构</h2>
+<h3 id="整体结构">整体结构</h3>
 <svg class="diagram" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Radar module to Radar Base to clients">
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
 <g font-family="Inter,system-ui,sans-serif" font-size="14">
@@ -49,10 +64,12 @@
 </g></svg>
 
 <div class="tw"><table><thead><tr><th>部分</th><th>作用</th></tr></thead><tbody><tr><td>雷达模块</td><td>运行雷达应用：每个应用在雷达上完成整条信号处理链并上报结果</td></tr><tr><td>Radar Base (ESP32-S3)</td><td>加载雷达应用，把结果转成 JSON，推送原始数据流，提供网页应用，接入你的 Wi-Fi</td></tr><tr><td>网页应用</td><td>选择任务、查看实时结果、修改设置。Wi-Fi 和 USB 下是同一个应用，支持 11 种语言</td></tr><tr><td>你自己的代码</td><td>通过 USB 或 WebSocket 读取 JSON 结果</td></tr><tr><td>智能家居</td><td>通过 MQTT 接入 Home Assistant（自动发现），ESPHome 组件</td></tr></tbody></table></div>
-<h2 id="连接方式">连接方式</h2>
-<div class="tw"><table><thead><tr><th>方式</th><th>适用场景</th><th>指南</th></tr></thead><tbody><tr><td>USB</td><td>初次体验、开发。随处可用，无需网络</td><td><a href="usb.html">浏览器中使用 USB</a></td></tr><tr><td>家庭 Wi-Fi</td><td>在家里用手机和电脑日常使用</td><td><a href="wifi.html">家庭 Wi-Fi</a></td></tr><tr><td>热点</td><td>首次设置，或连不上家庭网络时</td><td><a href="hotspot.html">热点备用</a></td></tr><tr><td>Home Assistant</td><td>自动化：灯光、提醒、仪表盘</td><td><a href="home-assistant.html">Home Assistant</a></td></tr></tbody></table></div>
-<p>Radar Base 永远不需要云端账号。你的雷达数据只留在自己的设备上。</p>
-<p>批量采购、预刷固件模块或定制固件： <a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=radar-base">Kymopsis B2B</a></p></main></div>
-<footer><span>© Kymopsis</span><span>无需云端。雷达数据只留在你自己的设备上。</span><a href="https://kymopsis.com">kymopsis.com</a></footer>
-<script>try{localStorage.setItem('kym.lang','zh-CN')}catch(e){}</script>
+<h3 id="已测试的硬件">已测试的硬件</h3>
+<div class="tw"><table><thead><tr><th>硬件</th><th>状态</th></tr></thead><tbody><tr><td>Kymopsis Radar Base 开发套件</td><td>已测试。开箱即用；已含板型配置</td></tr><tr><td>Kymopsis DIY 方案：ESP32-S3 开发板与载板上的 60 GHz 雷达模块，按<a href="getting-started.html">入门</a>接线</td><td>已测试。开箱即用；已含板型配置</td></tr><tr><td>其他开发板和雷达模块</td><td>未测试。请自行核对引脚分配和板型配置；应用随后会显示“未知板型，角度未校准”</td></tr></tbody></table></div>
+<h3 id="开放版与开发套件版">开放版与开发套件版</h3>
+<div class="tw"><table><thead><tr><th>功能</th><th>开放固件</th><th>开发套件固件</th></tr></thead><tbody><tr><td>从雷达内存运行雷达应用，实时视图</td><td>是</td><td>是</td></tr><tr><td>通过 USB 和 Wi-Fi 输出 JSON，11 种语言的网页应用</td><td>是</td><td>是</td></tr><tr><td>家庭 Wi-Fi、热点回退、Home Assistant（MQTT）</td><td>是</td><td>是</td></tr><tr><td>原始数据流、设置与自检</td><td>是</td><td>是</td></tr><tr><td>把应用写入雷达自身的闪存，并带备份</td><td>-</td><td>是</td></tr><tr><td>批量写入：PASS / FAIL、计数器、CSV 日志</td><td>-</td><td>是</td></tr><tr><td>出厂设置板型配置</td><td>-</td><td>是</td></tr></tbody></table></div>
+<h2 id="购买硬件">购买硬件</h2>
+<div class="tw"><table><thead><tr><th>套件</th><th>在哪里</th></tr></thead><tbody><tr><td>80 GHz 雷达液位计套件</td><td><a href="https://kymopsis.com/product/80-ghz-radar-level-sensor-development-kit/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=level">产品页</a></td></tr><tr><td>60 GHz Radar Base 开发套件</td><td><a href="https://kymopsis.com/product/60ghz-ceiling-presence-radar-development-kit/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=radar-base">产品页</a></td></tr><tr><td>批量、预烧录模块或定制固件</td><td><a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=radar-base">Kymopsis B2B</a></td></tr></tbody></table></div>
+<p>这些工具都不需要云账号。你的雷达数据只留在你自己的设备上。</p></main></div>
+<footer><span>© Kymopsis</span><span>无需云端。雷达数据只留在你自己的设备上。</span><a href="https://kymopsis.com/?utm_source=radar-site&amp;utm_medium=footer">kymopsis.com</a><a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=footer">B2B</a></footer>
 </body></html>

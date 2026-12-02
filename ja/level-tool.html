@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>レベル計ツールの使い方 · Kymopsis</title>
+<meta name="description" content="Kymopsis レベル計ブラウザツールの使い方：UART または RS-485 で接続、レンジと不感帯の設定、偽エコー学習、Modbus レジスタの読み取り、CSV 出力。"><link rel="canonical" href="https://radar.kymopsis.com/ja/level-tool.html">
+<link rel="icon" href="../favicon.png"><link rel="stylesheet" href="../site.css">
+<link rel="alternate" hreflang="en" href="https://radar.kymopsis.com/en/level-tool.html"><link rel="alternate" hreflang="zh-CN" href="https://radar.kymopsis.com/zh-CN/level-tool.html"><link rel="alternate" hreflang="zh-TW" href="https://radar.kymopsis.com/zh-TW/level-tool.html"><link rel="alternate" hreflang="ja" href="https://radar.kymopsis.com/ja/level-tool.html"><link rel="alternate" hreflang="ko" href="https://radar.kymopsis.com/ko/level-tool.html"><link rel="alternate" hreflang="de" href="https://radar.kymopsis.com/de/level-tool.html"><link rel="alternate" hreflang="fr" href="https://radar.kymopsis.com/fr/level-tool.html"><link rel="alternate" hreflang="es" href="https://radar.kymopsis.com/es/level-tool.html"><link rel="alternate" hreflang="pt" href="https://radar.kymopsis.com/pt/level-tool.html"><link rel="alternate" hreflang="it" href="https://radar.kymopsis.com/it/level-tool.html"><link rel="alternate" hreflang="ru" href="https://radar.kymopsis.com/ru/level-tool.html">
+</head><body>
+<header class="top"><div class="in"><a class="brand" href="index.html"><img src="../logo.svg" alt="Kymopsis"><span>レーダーガイドとツール</span></a>
+<nav class="tnav"><a href="index.html">ガイド</a><a href="/app/">Radar Base アプリ</a><a href="/level/">レベル計ツール</a></nav><div class="sp"></div>
+<select class="lang" aria-label="Language" onchange="try{localStorage.setItem('kym.lang',this.value)}catch(e){}location.href='../'+this.value+'/level-tool.html'"><option value="en">English</option><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="ja" selected>日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ru">Русский</option></select></div></header>
+<div class="wrap"><button class="tocbtn" type="button" onclick="document.body.classList.toggle('tocopen')">目次</button>
+<nav class="side"><a href="index.html">概要</a><div class="ps">80 GHz レベル計</div><div class="ng"><a href="level-sensor.html">レベル計ガイド</a><a href="level-tool.html" class=on>レベル計ツールの使い方</a></div><div class="ps">60 GHz Radar Base</div><div class="ng"><div class="nh">はじめに</div><a href="getting-started.html">はじめに</a></div><div class="ng"><div class="nh">接続</div><a href="usb.html">ブラウザーで USB</a><a href="wifi.html">自宅の Wi-Fi</a><a href="hotspot.html">ホットスポット</a></div><div class="ng"><div class="nh">スマートホーム</div><a href="home-assistant.html">Home Assistant</a><a href="esphome.html">ESPHome</a></div><div class="ng"><div class="nh">開発</div><a href="raw-data.html">生データ</a><a href="json-api.html">JSON と API</a><a href="devkit-flashing.html">開発キット書き込み</a><a href="downloads.html">ダウンロード</a></div><div class="ng"><div class="nh">ヘルプ</div><a href="faq.html">FAQ</a></div></nav>
+<main><h1 id="レベル計ツールの使い方">レベル計ツールの使い方</h1>
+<p><a href="/level/">レベル計ツール</a>はすべてブラウザ内で動き、何もアップロードしません。デスクトップの <strong>Chrome または Edge</strong>（Web Serial）が必要です。ハードウェアがなければ <strong>デモデータ</strong> を押して動きを確認できます。</p>
+<div class="cards">
+<a class="card" href="/level/"><b>レベル計ツールを開く</b><span>デスクトップの Chrome / Edge、インストール不要。</span></a>
+<a class="card" href="https://github.com/Kymopsis/radar-level-sensor-gui/releases/latest"><b>Windows アプリを使う</b><span>同じ機能。Chrome や Edge のない PC 向け。</span></a>
+</div>
+<h2 id="uart-での最初の測定">UART での最初の測定</h2>
+<ol><li><a href="level-sensor.html">レベル計ガイド</a>のとおりにボードを配線し、USB-TTL 変換器をパソコンに挿します。</li><li>ツールを開き、<strong>UART · レーダーボード</strong>、115200 baud を選んで <strong>接続…</strong> を押し、変換器のシリアルポートを選びます。</li><li>距離がメートルで表示され、最小、最大、平均、標準偏差も出ます。エコー波形は各反射を示し、いちばん高いピークが液面のはずです。</li></ol>
+<h2 id="測定設定">測定設定</h2>
+<div class="tw"><table><thead><tr><th>設定</th><th>働き</th></tr></thead><tbody><tr><td>不感帯</td><td>これより近いエコーは無視します（既定 0.06 m）</td></tr><tr><td>最大レンジ</td><td>探索する最遠距離。短いほどエコー波形が細かくなります：20 m まではビンあたり 0.04 m、それ以上は 0.16 m</td></tr><tr><td>センサーオフセット</td><td>報告距離をずらします（例：タンクのフランジ基準）</td></tr><tr><td>間隔</td><td>測定の間隔、100 ms 以上</td></tr><tr><td>エコー波形のストリーム</td><td>距離だけ必要なときはオフに</td></tr></tbody></table></div>
+<p>接続後に <strong>デバイスから全設定を読み込む</strong> を押すと、ボードに保存された値が見られます。</p>
+<h2 id="偽エコー学習">偽エコー学習</h2>
+<p>タンク内の固定物（はしご、溶接線、投入口）も反射します。学習するとそれらを記録して無視します：</p>
+<ol><li>タンクを空にするか、学習する範囲より下の既知のレベルにします。</li><li><strong>学習</strong> タブで <strong>全レンジ</strong>、<strong>範囲</strong>、または <strong>残りの範囲</strong> を選び、<strong>偽エコーを学習</strong> を押します。</li><li><strong>表示</strong> を <strong>偽エコー波形</strong> に切り替えて保存内容を確認します。小さなエコーがまだ勝つときはしきい値を上げます。</li></ol>
+<h2 id="rs-485-modbus-60-m-完成品">RS-485 Modbus（60 m 完成品）</h2>
+<p><strong>RS-485 · Modbus RTU</strong>、9600 baud、8N1、アドレス 1、プロファイル <strong>Kymopsis 60 m complete unit</strong> を選んで接続します。ツールが距離、レベル、充填率をポーリングします。容器の高さを入れると距離からレベルと充填率を計算します。RS-485 モードは普通の Modbus RTU マスターです。ほかのレベル発信器では、ファンクション 03 か 04、ワード順、レジスタを選ぶか、<strong>カスタムレジスタ</strong> に JSON プロファイルを貼り付けます。</p>
+<h2 id="デバイスタブと-csv">デバイスタブと CSV</h2>
+<ul><li><strong>デバイス</strong>：デバイスアドレス（1–247）と送信レベルの設定、信号強度の読み取り、再起動、工場出荷時リセット。</li><li><strong>CSV 出力</strong> はすべての測定値をタイムスタンプ付きで保存します。<strong>クリア</strong> で新しい記録を始めます。</li></ul>
+<p>困ったときは<a href="https://github.com/Kymopsis/radar-level-sensor-gui/blob/main/docs/user-guide.md">ユーザーガイド</a>を見るか、support@kymopsis.com までご連絡ください。</p></main></div>
+<footer><span>© Kymopsis</span><span>クラウドは不要。レーダーのデータは自分のデバイスの中だけに残ります。</span><a href="https://kymopsis.com/?utm_source=radar-site&amp;utm_medium=footer">kymopsis.com</a><a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=footer">B2B</a></footer>
+</body></html>
