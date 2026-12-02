@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使用液位计工具 · Kymopsis</title>
+<meta name="description" content="如何使用 Kymopsis 液位计浏览器工具：通过 UART 或 RS-485 连接，设置量程和盲区，学习虚假回波，读取 Modbus 寄存器并导出 CSV。"><link rel="canonical" href="https://radar.kymopsis.com/zh-CN/level-tool.html">
+<link rel="icon" href="../favicon.png"><link rel="stylesheet" href="../site.css">
+<link rel="alternate" hreflang="en" href="https://radar.kymopsis.com/en/level-tool.html"><link rel="alternate" hreflang="zh-CN" href="https://radar.kymopsis.com/zh-CN/level-tool.html"><link rel="alternate" hreflang="zh-TW" href="https://radar.kymopsis.com/zh-TW/level-tool.html"><link rel="alternate" hreflang="ja" href="https://radar.kymopsis.com/ja/level-tool.html"><link rel="alternate" hreflang="ko" href="https://radar.kymopsis.com/ko/level-tool.html"><link rel="alternate" hreflang="de" href="https://radar.kymopsis.com/de/level-tool.html"><link rel="alternate" hreflang="fr" href="https://radar.kymopsis.com/fr/level-tool.html"><link rel="alternate" hreflang="es" href="https://radar.kymopsis.com/es/level-tool.html"><link rel="alternate" hreflang="pt" href="https://radar.kymopsis.com/pt/level-tool.html"><link rel="alternate" hreflang="it" href="https://radar.kymopsis.com/it/level-tool.html"><link rel="alternate" hreflang="ru" href="https://radar.kymopsis.com/ru/level-tool.html">
+</head><body>
+<header class="top"><div class="in"><a class="brand" href="index.html"><img src="../logo.svg" alt="Kymopsis"><span>雷达指南与工具</span></a>
+<nav class="tnav"><a href="index.html">指南</a><a href="/app/">Radar Base 应用</a><a href="/level/">液位计工具</a></nav><div class="sp"></div>
+<select class="lang" aria-label="Language" onchange="try{localStorage.setItem('kym.lang',this.value)}catch(e){}location.href='../'+this.value+'/level-tool.html'"><option value="en">English</option><option value="zh-CN" selected>简体中文</option><option value="zh-TW">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ru">Русский</option></select></div></header>
+<div class="wrap"><button class="tocbtn" type="button" onclick="document.body.classList.toggle('tocopen')">目录</button>
+<nav class="side"><a href="index.html">概览</a><div class="ps">80 GHz 液位计</div><div class="ng"><a href="level-sensor.html">液位计指南</a><a href="level-tool.html" class=on>使用液位计工具</a></div><div class="ps">60 GHz Radar Base</div><div class="ng"><div class="nh">开始</div><a href="getting-started.html">快速上手</a></div><div class="ng"><div class="nh">连接</div><a href="usb.html">浏览器中使用 USB</a><a href="wifi.html">家庭 Wi-Fi</a><a href="hotspot.html">热点备用</a></div><div class="ng"><div class="nh">智能家居</div><a href="home-assistant.html">Home Assistant</a><a href="esphome.html">ESPHome</a></div><div class="ng"><div class="nh">开发</div><a href="raw-data.html">原始数据</a><a href="json-api.html">JSON 与 API</a><a href="devkit-flashing.html">开发套件写入</a><a href="downloads.html">下载</a></div><div class="ng"><div class="nh">帮助</div><a href="faq.html">常见问题</a></div></nav>
+<main><h1 id="使用液位计工具">使用液位计工具</h1>
+<p><a href="/level/">液位计工具</a>完全在你的浏览器里运行，不上传任何数据。需要桌面版 <strong>Chrome 或 Edge</strong>（Web Serial）。没有硬件时，按 <strong>演示数据</strong> 看看效果。</p>
+<div class="cards">
+<a class="card" href="/level/"><b>打开液位计工具</b><span>桌面版 Chrome 或 Edge，免安装。</span></a>
+<a class="card" href="https://github.com/Kymopsis/radar-level-sensor-gui/releases/latest"><b>改用 Windows 应用</b><span>功能相同，适合没有 Chrome 或 Edge 的电脑。</span></a>
+</div>
+<h2 id="通过-uart-完成第一次测量">通过 UART 完成第一次测量</h2>
+<ol><li>按<a href="level-sensor.html">液位计指南</a>接好雷达板，把 USB 转 TTL 模块插到电脑上。</li><li>打开工具，选择 <strong>UART · 雷达板</strong>、115200 波特，点 <strong>连接…</strong>，选择转接模块的串口。</li><li>距离以米显示，同时给出最小、最大、平均值和标准差。回波曲线显示每个反射，最高的峰应该就是你的液面。</li></ol>
+<h2 id="测量设置">测量设置</h2>
+<div class="tw"><table><thead><tr><th>设置</th><th>作用</th></tr></thead><tbody><tr><td>盲区</td><td>比这更近的回波会被忽略（默认 0.06 m）</td></tr><tr><td>最大量程</td><td>搜索的最远距离。量程越短回波曲线越细：20 m 以内每格 0.04 m，以上每格 0.16 m</td></tr><tr><td>传感器偏移</td><td>平移报告的距离，比如以罐口法兰为零点</td></tr><tr><td>间隔</td><td>两次测量之间的时间，至少 100 ms</td></tr><tr><td>回波曲线流</td><td>只需要距离时可以关掉</td></tr></tbody></table></div>
+<p>连接后点 <strong>从设备读取全部设置</strong>，查看雷达板里保存的参数。</p>
+<h2 id="虚假回波学习">虚假回波学习</h2>
+<p>罐里的固定物体（爬梯、焊缝、进料口）也会反射。学习会把它们记录下来并忽略：</p>
+<ol><li>清空储罐，或让液位处在要学习的区域以下的已知位置。</li><li>在 <strong>学习</strong> 页选择 <strong>全量程</strong>、<strong>区域</strong> 或 <strong>剩余区域</strong>，然后点 <strong>学习虚假回波</strong>。</li><li>把 <strong>显示</strong> 切到 <strong>虚假回波曲线</strong>，检查保存的内容。小回波仍然干扰时，提高阈值。</li></ol>
+<h2 id="rs-485-modbus-60-m-整机">RS-485 Modbus（60 m 整机）</h2>
+<p>选择 <strong>RS-485 · Modbus RTU</strong>、9600 波特、8N1、地址 1、配置 <strong>Kymopsis 60 m complete unit</strong>，然后连接。工具会轮询距离、液位和百分比。填入容器高度，就能由距离算出液位和百分比。RS-485 模式是一个普通的 Modbus RTU 主站：读其他液位变送器时，选择功能码 03 或 04、字序和寄存器，或在 <strong>自定义寄存器</strong> 里粘贴 JSON 配置。</p>
+<h2 id="设备页和-csv">设备页和 CSV</h2>
+<ul><li><strong>设备</strong>：设置设备地址（1–247）和发射功率等级，读取信号强度，重启或恢复出厂设置。</li><li><strong>导出 CSV</strong> 保存每条带时间戳的读数；<strong>清除</strong> 开始新的一组数据。</li></ul>
+<p>遇到问题？查看<a href="https://github.com/Kymopsis/radar-level-sensor-gui/blob/main/docs/user-guide.md">用户指南</a>，或写信到 support@kymopsis.com。</p></main></div>
+<footer><span>© Kymopsis</span><span>无需云端。雷达数据只留在你自己的设备上。</span><a href="https://kymopsis.com/?utm_source=radar-site&amp;utm_medium=footer">kymopsis.com</a><a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=footer">B2B</a></footer>
+</body></html>

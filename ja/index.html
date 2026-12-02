@@ -1,25 +1,40 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kymopsis Radar Base · Kymopsis Radar Base</title>
+<title>レーダーガイドとブラウザツール · Kymopsis</title>
+<meta name="description" content="Kymopsis レーダー開発キットのガイドとブラウザツール：60 GHz Radar Base と 80 GHz レーダーレベル計。ブラウザで動作、クラウド不要。"><link rel="canonical" href="https://radar.kymopsis.com/ja/index.html">
 <link rel="icon" href="../favicon.png"><link rel="stylesheet" href="../site.css">
-<link rel="alternate" hreflang="en" href="../en/index.html"><link rel="alternate" hreflang="zh-CN" href="../zh-CN/index.html"><link rel="alternate" hreflang="zh-TW" href="../zh-TW/index.html"><link rel="alternate" hreflang="ja" href="../ja/index.html"><link rel="alternate" hreflang="ko" href="../ko/index.html"><link rel="alternate" hreflang="de" href="../de/index.html"><link rel="alternate" hreflang="fr" href="../fr/index.html"><link rel="alternate" hreflang="es" href="../es/index.html"><link rel="alternate" hreflang="pt" href="../pt/index.html"><link rel="alternate" hreflang="it" href="../it/index.html"><link rel="alternate" hreflang="ru" href="../ru/index.html">
+<link rel="alternate" hreflang="en" href="https://radar.kymopsis.com/"><link rel="alternate" hreflang="zh-CN" href="https://radar.kymopsis.com/zh-CN/index.html"><link rel="alternate" hreflang="zh-TW" href="https://radar.kymopsis.com/zh-TW/index.html"><link rel="alternate" hreflang="ja" href="https://radar.kymopsis.com/ja/index.html"><link rel="alternate" hreflang="ko" href="https://radar.kymopsis.com/ko/index.html"><link rel="alternate" hreflang="de" href="https://radar.kymopsis.com/de/index.html"><link rel="alternate" hreflang="fr" href="https://radar.kymopsis.com/fr/index.html"><link rel="alternate" hreflang="es" href="https://radar.kymopsis.com/es/index.html"><link rel="alternate" hreflang="pt" href="https://radar.kymopsis.com/pt/index.html"><link rel="alternate" hreflang="it" href="https://radar.kymopsis.com/it/index.html"><link rel="alternate" hreflang="ru" href="https://radar.kymopsis.com/ru/index.html"><link rel="alternate" hreflang="x-default" href="https://radar.kymopsis.com/">
 </head><body>
-<header class="top"><div class="in"><a class="brand" href="index.html"><img src="../logo.svg" alt="Kymopsis"><span>Radar Base</span></a>
-<div class="sp"></div><a class="btn pri" href="../">アプリを開く</a>
-<select class="lang" aria-label="Language" onchange="location.href='../'+this.value+'/index.html'"><option value="en">English</option><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="ja" selected>日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ru">Русский</option></select></div></header>
-<div class="wrap"><nav class="side"><a href="index.html" class=on>概要</a><div class="ng"><div class="nh">はじめに</div><a href="getting-started.html">はじめに</a></div><div class="ng"><div class="nh">接続</div><a href="usb.html">ブラウザーで USB</a><a href="wifi.html">自宅の Wi-Fi</a><a href="hotspot.html">ホットスポット</a></div><div class="ng"><div class="nh">スマートホーム</div><a href="home-assistant.html">Home Assistant</a><a href="esphome.html">ESPHome</a></div><div class="ng"><div class="nh">開発</div><a href="raw-data.html">生データ</a><a href="json-api.html">JSON と API</a><a href="devkit-flashing.html">開発キット書き込み</a><a href="downloads.html">ダウンロード</a></div><div class="ng"><div class="nh">ヘルプ</div><a href="faq.html">FAQ</a></div></nav>
-<main><h1 id="radar-base">Radar Base</h1>
+<header class="top"><div class="in"><a class="brand" href="index.html"><img src="../logo.svg" alt="Kymopsis"><span>レーダーガイドとツール</span></a>
+<nav class="tnav"><a href="index.html" class=on>ガイド</a><a href="/app/">Radar Base アプリ</a><a href="/level/">レベル計ツール</a></nav><div class="sp"></div>
+<select class="lang" aria-label="Language" onchange="try{localStorage.setItem('kym.lang',this.value)}catch(e){}location.href='../'+this.value+'/index.html'"><option value="en">English</option><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="ja" selected>日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ru">Русский</option></select></div></header>
+<div class="wrap"><button class="tocbtn" type="button" onclick="document.body.classList.toggle('tocopen')">目次</button>
+<nav class="side"><a href="index.html" class=on>概要</a><div class="ps">80 GHz レベル計</div><div class="ng"><a href="level-sensor.html">レベル計ガイド</a><a href="level-tool.html">レベル計ツールの使い方</a></div><div class="ps">60 GHz Radar Base</div><div class="ng"><div class="nh">はじめに</div><a href="getting-started.html">はじめに</a></div><div class="ng"><div class="nh">接続</div><a href="usb.html">ブラウザーで USB</a><a href="wifi.html">自宅の Wi-Fi</a><a href="hotspot.html">ホットスポット</a></div><div class="ng"><div class="nh">スマートホーム</div><a href="home-assistant.html">Home Assistant</a><a href="esphome.html">ESPHome</a></div><div class="ng"><div class="nh">開発</div><a href="raw-data.html">生データ</a><a href="json-api.html">JSON と API</a><a href="devkit-flashing.html">開発キット書き込み</a><a href="downloads.html">ダウンロード</a></div><div class="ng"><div class="nh">ヘルプ</div><a href="faq.html">FAQ</a></div></nav>
+<main><h1 id="レーダーガイドとブラウザツール">レーダーガイドとブラウザツール</h1>
+<p>Kymopsis レーダー開発キットのセットアップガイドとブラウザツールです：<strong>80 GHz レーダーレベル計</strong>と <strong>60 GHz Radar Base</strong>（在室検知、ハンドジェスチャー、呼吸）。すべてブラウザか自分のネットワーク内で動きます。</p>
+<h2 id="ブラウザツール">ブラウザツール</h2>
+<div class="cards">
+<a class="card" href="/level/"><b>レベル計ツール</b><span>80 GHz レベル計の距離、エコー波形、設定を UART または RS-485 Modbus で読み取ります。</span></a>
+<a class="card" href="/app/"><b>Radar Base Web アプリ</b><span>60 GHz Radar Base を USB で接続し、オープンファームウェアをワンクリックで書き込み、結果をリアルタイムで表示します。</span></a>
+</div>
+<p class="note">どちらのツールも Web Serial を使います：デスクトップの Chrome または Edge が必要です。スマホではこのガイドを読むか、Wi-Fi 経由で Radar Base ボードを開いてください。</p>
+<h2 id="80-ghz-レーダーレベル計">80 GHz レーダーレベル計</h2>
+<p>76–81 GHz の FMCW レーダーで、タンク、サイロ、ピット、井戸の液体や粉体のレベルを非接触で測ります。不感帯は 6 cm。レベル計ファームウェアは固定で、キットは密閉されたタンクや容器内でのレベル測定用です。</p>
+<ul><li><strong>20 m キット</strong>：レーダーボード + レンズレドーム、当社実測 ±2 mm、3.3 V UART（USB-TTL 変換器付き）。</li><li><strong>60 m 完成品</strong>：ディスプレイ付き金属ハウジングに大型レンズ、±4 mm、RS-485 Modbus RTU と 4–20 mA。</li><li><strong>60 m 開発者キット</strong>：同じボードと大型レンズ。ハウジングは自分で 3D プリント。3.3 V UART。</li></ul>
+<div class="cards">
+<a class="card" href="level-sensor.html"><b>レベル計ガイド</b><span>どの版を選ぶか、UART と RS-485 の配線、同梱品。</span></a>
+<a class="card" href="level-tool.html"><b>レベル計ツールの使い方</b><span>接続、レンジ設定、偽エコー学習、Modbus 読み取り、CSV 出力。</span></a>
+</div>
+<h2 id="60-ghz-radar-base">60 GHz Radar Base</h2>
 <p>Radar Base は、60 GHz ミリ波レーダーモジュールを、あなたのパソコン、スマホ、スマートホームにつなぎます。 レーダーの処理はレーダー自身のチップが行います。Radar Base はレーダーアプリを読み込み、結果をシンプルな JSON 形式に変換して、 USB と Wi-Fi で提供します。</p>
 <div class="cards">
-<a class="card" href="getting-started.html"><b>ビルド済みのレーダーアプリを動かす</b><span>人物位置の 3D 表示、転倒検知、呼吸と心拍。コーディング不要。</span></a>
-<a class="card" href="usb.html"><b>USB でブラウザーから使う</b><span>つないで、Chrome か Edge でこのサイトを開くだけ。Wi-Fi は不要です。</span></a>
-<a class="card" href="wifi.html"><b>自宅の Wi-Fi につなぐ</b><span>自宅のどのスマホやパソコンからでも http://kymradar.local で使えます。</span></a>
-<a class="card" href="json-api.html"><b>独自の連携を作る</b><span>USB または WebSocket 経由で、どのプログラムからでも結果を JSON で読み取れます。</span></a>
+<a class="card" href="getting-started.html"><b>はじめに</b><span>開封から約 15 分でリアルタイム結果：在室検知、ハンドジェスチャー、呼吸（実験的機能、医療用ではありません）。</span></a>
+<a class="card" href="usb.html"><b>USB でブラウザから使う</b><span>つないで Chrome か Edge で Web アプリを開くだけ。Wi-Fi 不要。</span></a>
+<a class="card" href="wifi.html"><b>自宅の Wi-Fi につなぐ</b><span>家のスマホやパソコンから http://kymradar.local で開けます。</span></a>
+<a class="card" href="home-assistant.html"><b>Home Assistant と ESPHome</b><span>MQTT 自動検出、または ESPHome コンポーネント。</span></a>
+<a class="card" href="json-api.html"><b>独自の連携を作る</b><span>USB または WebSocket 経由で、どのプログラムからも JSON で結果を読めます。</span></a>
+<a class="card" href="downloads.html"><b>ダウンロード</b><span>Windows 版 Radar Studio、オープンファームウェア、ソースコード。</span></a>
 </div>
-<h2 id="動作確認済みのハードウェア">動作確認済みのハードウェア</h2>
-<div class="tw"><table><thead><tr><th>ハードウェア</th><th>状態</th></tr></thead><tbody><tr><td>Kymopsis Radar Base 開発キット</td><td>動作確認済み。すぐに使えます。ボードプロファイル付き</td></tr><tr><td>Kymopsis DIY 構成：ESP32-S3 DevKit とキャリアボード上の 60 GHz レーダーモジュール。<a href="getting-started.html">はじめに</a>の配線どおり</td><td>動作確認済み。すぐに使えます。ボードプロファイル付き</td></tr><tr><td>その他のボードとレーダーモジュール</td><td>未確認。ピン割り当てとボードプロファイルをご自身で確認してください。その場合、アプリには「不明なボード、角度は未校正」と表示されます</td></tr></tbody></table></div>
-<h2 id="オープン版と開発キット版">オープン版と開発キット版</h2>
-<div class="tw"><table><thead><tr><th>機能</th><th>オープンファームウェア</th><th>開発キット用ファームウェア</th></tr></thead><tbody><tr><td>レーダーのメモリからレーダーアプリを実行、ライブ表示</td><td>はい</td><td>はい</td></tr><tr><td>USB と Wi-Fi 経由の JSON、11 言語の Web アプリ</td><td>はい</td><td>はい</td></tr><tr><td>家庭の Wi-Fi、ホットスポットへのフォールバック、Home Assistant（MQTT）</td><td>はい</td><td>はい</td></tr><tr><td>生データのストリーム、設定、セルフテスト</td><td>はい</td><td>はい</td></tr><tr><td>アプリをレーダー自身のフラッシュに書き込み（バックアップ付き）</td><td>-</td><td>はい</td></tr><tr><td>一括書き込み：PASS / FAIL、カウンター、CSV ログ</td><td>-</td><td>はい</td></tr><tr><td>工場出荷時にボードプロファイルを設定</td><td>-</td><td>はい</td></tr></tbody></table></div>
-<h2 id="全体の構成">全体の構成</h2>
+<h3 id="全体の構成">全体の構成</h3>
 <svg class="diagram" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Radar module to Radar Base to clients">
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
 <g font-family="Inter,system-ui,sans-serif" font-size="14">
@@ -49,10 +64,12 @@
 </g></svg>
 
 <div class="tw"><table><thead><tr><th>部品</th><th>役割</th></tr></thead><tbody><tr><td>レーダーモジュール</td><td>レーダーアプリを実行します。各アプリは信号処理の全工程をレーダー上で行い、結果を報告します</td></tr><tr><td>Radar Base (ESP32-S3)</td><td>レーダーアプリを読み込み、結果を JSON に変換し、生データを流し、Web アプリを提供し、Wi-Fi に参加します</td></tr><tr><td>Web アプリ</td><td>タスクを選び、リアルタイムの結果を見て、設定を変えます。Wi-Fi でも USB でも同じアプリで、11 言語に対応します</td></tr><tr><td>自分のコード</td><td>USB または WebSocket 経由で JSON の結果を読み取ります</td></tr><tr><td>スマートホーム</td><td>MQTT 経由の Home Assistant（自動検出）、ESPHome コンポーネント</td></tr></tbody></table></div>
-<h2 id="接続方法">接続方法</h2>
-<div class="tw"><table><thead><tr><th>モード</th><th>使う場面</th><th>ガイド</th></tr></thead><tbody><tr><td>USB</td><td>最初の一歩、開発。どこでも使え、ネットワーク不要</td><td><a href="usb.html">ブラウザーで USB を使う</a></td></tr><tr><td>自宅の Wi-Fi</td><td>自宅のスマホやパソコンから普段使いする</td><td><a href="wifi.html">自宅の Wi-Fi</a></td></tr><tr><td>ホットスポット</td><td>最初のセットアップ、または自宅のネットワークに届かないとき</td><td><a href="hotspot.html">ホットスポットのフォールバック</a></td></tr><tr><td>Home Assistant</td><td>オートメーション：照明、通知、ダッシュボード</td><td><a href="home-assistant.html">Home Assistant</a></td></tr></tbody></table></div>
-<p>Radar Base はクラウドアカウントを必要としません。レーダーのデータは自分のデバイスの中だけに残ります。</p>
-<p>大量購入、書き込み済みモジュール、カスタムファームウェア： <a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=radar-base">Kymopsis B2B</a></p></main></div>
-<footer><span>© Kymopsis</span><span>クラウドは不要。レーダーのデータは自分のデバイスの中だけに残ります。</span><a href="https://kymopsis.com">kymopsis.com</a></footer>
-<script>try{localStorage.setItem('kym.lang','ja')}catch(e){}</script>
+<h3 id="動作確認済みのハードウェア">動作確認済みのハードウェア</h3>
+<div class="tw"><table><thead><tr><th>ハードウェア</th><th>状態</th></tr></thead><tbody><tr><td>Kymopsis Radar Base 開発キット</td><td>動作確認済み。すぐに使えます。ボードプロファイル付き</td></tr><tr><td>Kymopsis DIY 構成：ESP32-S3 DevKit とキャリアボード上の 60 GHz レーダーモジュール。<a href="getting-started.html">はじめに</a>の配線どおり</td><td>動作確認済み。すぐに使えます。ボードプロファイル付き</td></tr><tr><td>その他のボードとレーダーモジュール</td><td>未確認。ピン割り当てとボードプロファイルをご自身で確認してください。その場合、アプリには「不明なボード、角度は未校正」と表示されます</td></tr></tbody></table></div>
+<h3 id="オープン版と開発キット版">オープン版と開発キット版</h3>
+<div class="tw"><table><thead><tr><th>機能</th><th>オープンファームウェア</th><th>開発キット用ファームウェア</th></tr></thead><tbody><tr><td>レーダーのメモリからレーダーアプリを実行、ライブ表示</td><td>はい</td><td>はい</td></tr><tr><td>USB と Wi-Fi 経由の JSON、11 言語の Web アプリ</td><td>はい</td><td>はい</td></tr><tr><td>家庭の Wi-Fi、ホットスポットへのフォールバック、Home Assistant（MQTT）</td><td>はい</td><td>はい</td></tr><tr><td>生データのストリーム、設定、セルフテスト</td><td>はい</td><td>はい</td></tr><tr><td>アプリをレーダー自身のフラッシュに書き込み（バックアップ付き）</td><td>-</td><td>はい</td></tr><tr><td>一括書き込み：PASS / FAIL、カウンター、CSV ログ</td><td>-</td><td>はい</td></tr><tr><td>工場出荷時にボードプロファイルを設定</td><td>-</td><td>はい</td></tr></tbody></table></div>
+<h2 id="ハードウェアの入手">ハードウェアの入手</h2>
+<div class="tw"><table><thead><tr><th>キット</th><th>入手先</th></tr></thead><tbody><tr><td>80 GHz レーダーレベル計キット</td><td><a href="https://kymopsis.com/product/80-ghz-radar-level-sensor-development-kit/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=level">製品ページ</a></td></tr><tr><td>60 GHz Radar Base 開発キット</td><td><a href="https://kymopsis.com/product/60ghz-ceiling-presence-radar-development-kit/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=radar-base">製品ページ</a></td></tr><tr><td>量産、書き込み済みモジュール、カスタムファームウェア</td><td><a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=radar-base">Kymopsis B2B</a></td></tr></tbody></table></div>
+<p>どのツールもクラウドアカウントは不要です。レーダーデータは自分のデバイスにだけ残ります。</p></main></div>
+<footer><span>© Kymopsis</span><span>クラウドは不要。レーダーのデータは自分のデバイスの中だけに残ります。</span><a href="https://kymopsis.com/?utm_source=radar-site&amp;utm_medium=footer">kymopsis.com</a><a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=footer">B2B</a></footer>
 </body></html>

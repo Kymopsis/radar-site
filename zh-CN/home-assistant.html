@@ -1,12 +1,14 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Home Assistant · Kymopsis Radar Base</title>
+<title>Home Assistant · Kymopsis</title>
+<meta name="description" content="Kymopsis 雷达开发套件的指南和浏览器工具：60 GHz Radar Base 与 80 GHz 雷达液位计。不用云端。"><link rel="canonical" href="https://radar.kymopsis.com/zh-CN/home-assistant.html">
 <link rel="icon" href="../favicon.png"><link rel="stylesheet" href="../site.css">
-<link rel="alternate" hreflang="en" href="../en/home-assistant.html"><link rel="alternate" hreflang="zh-CN" href="../zh-CN/home-assistant.html"><link rel="alternate" hreflang="zh-TW" href="../zh-TW/home-assistant.html"><link rel="alternate" hreflang="ja" href="../ja/home-assistant.html"><link rel="alternate" hreflang="ko" href="../ko/home-assistant.html"><link rel="alternate" hreflang="de" href="../de/home-assistant.html"><link rel="alternate" hreflang="fr" href="../fr/home-assistant.html"><link rel="alternate" hreflang="es" href="../es/home-assistant.html"><link rel="alternate" hreflang="pt" href="../pt/home-assistant.html"><link rel="alternate" hreflang="it" href="../it/home-assistant.html"><link rel="alternate" hreflang="ru" href="../ru/home-assistant.html">
+<link rel="alternate" hreflang="en" href="https://radar.kymopsis.com/en/home-assistant.html"><link rel="alternate" hreflang="zh-CN" href="https://radar.kymopsis.com/zh-CN/home-assistant.html"><link rel="alternate" hreflang="zh-TW" href="https://radar.kymopsis.com/zh-TW/home-assistant.html"><link rel="alternate" hreflang="ja" href="https://radar.kymopsis.com/ja/home-assistant.html"><link rel="alternate" hreflang="ko" href="https://radar.kymopsis.com/ko/home-assistant.html"><link rel="alternate" hreflang="de" href="https://radar.kymopsis.com/de/home-assistant.html"><link rel="alternate" hreflang="fr" href="https://radar.kymopsis.com/fr/home-assistant.html"><link rel="alternate" hreflang="es" href="https://radar.kymopsis.com/es/home-assistant.html"><link rel="alternate" hreflang="pt" href="https://radar.kymopsis.com/pt/home-assistant.html"><link rel="alternate" hreflang="it" href="https://radar.kymopsis.com/it/home-assistant.html"><link rel="alternate" hreflang="ru" href="https://radar.kymopsis.com/ru/home-assistant.html">
 </head><body>
-<header class="top"><div class="in"><a class="brand" href="index.html"><img src="../logo.svg" alt="Kymopsis"><span>Radar Base</span></a>
-<div class="sp"></div><a class="btn pri" href="../">打开应用</a>
-<select class="lang" aria-label="Language" onchange="location.href='../'+this.value+'/home-assistant.html'"><option value="en">English</option><option value="zh-CN" selected>简体中文</option><option value="zh-TW">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ru">Русский</option></select></div></header>
-<div class="wrap"><nav class="side"><a href="index.html">概览</a><div class="ng"><div class="nh">开始</div><a href="getting-started.html">快速上手</a></div><div class="ng"><div class="nh">连接</div><a href="usb.html">浏览器中使用 USB</a><a href="wifi.html">家庭 Wi-Fi</a><a href="hotspot.html">热点备用</a></div><div class="ng"><div class="nh">智能家居</div><a href="home-assistant.html" class=on>Home Assistant</a><a href="esphome.html">ESPHome</a></div><div class="ng"><div class="nh">开发</div><a href="raw-data.html">原始数据</a><a href="json-api.html">JSON 与 API</a><a href="devkit-flashing.html">开发套件写入</a><a href="downloads.html">下载</a></div><div class="ng"><div class="nh">帮助</div><a href="faq.html">常见问题</a></div></nav>
+<header class="top"><div class="in"><a class="brand" href="index.html"><img src="../logo.svg" alt="Kymopsis"><span>雷达指南与工具</span></a>
+<nav class="tnav"><a href="index.html">指南</a><a href="/app/">Radar Base 应用</a><a href="/level/">液位计工具</a></nav><div class="sp"></div>
+<select class="lang" aria-label="Language" onchange="try{localStorage.setItem('kym.lang',this.value)}catch(e){}location.href='../'+this.value+'/home-assistant.html'"><option value="en">English</option><option value="zh-CN" selected>简体中文</option><option value="zh-TW">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ru">Русский</option></select></div></header>
+<div class="wrap"><button class="tocbtn" type="button" onclick="document.body.classList.toggle('tocopen')">目录</button>
+<nav class="side"><a href="index.html">概览</a><div class="ps">80 GHz 液位计</div><div class="ng"><a href="level-sensor.html">液位计指南</a><a href="level-tool.html">使用液位计工具</a></div><div class="ps">60 GHz Radar Base</div><div class="ng"><div class="nh">开始</div><a href="getting-started.html">快速上手</a></div><div class="ng"><div class="nh">连接</div><a href="usb.html">浏览器中使用 USB</a><a href="wifi.html">家庭 Wi-Fi</a><a href="hotspot.html">热点备用</a></div><div class="ng"><div class="nh">智能家居</div><a href="home-assistant.html" class=on>Home Assistant</a><a href="esphome.html">ESPHome</a></div><div class="ng"><div class="nh">开发</div><a href="raw-data.html">原始数据</a><a href="json-api.html">JSON 与 API</a><a href="devkit-flashing.html">开发套件写入</a><a href="downloads.html">下载</a></div><div class="ng"><div class="nh">帮助</div><a href="faq.html">常见问题</a></div></nav>
 <main><h1 id="home-assistant">Home Assistant</h1>
 <p>Radar Base 会通过 MQTT 自动发现出现在 Home Assistant 中。你使用自己的 MQTT 代理（broker），通常是 Home Assistant 里的 <strong>Mosquitto broker</strong> 加载项。Kymopsis 不运行任何代理，也没有云端；数据不会离开你的网络。</p>
 <h2 id="你需要准备">你需要准备</h2>
@@ -14,7 +16,7 @@
 <p>记下代理的地址、端口（通常是 1883）、用户名和密码。</p>
 <ul><li>一个 <strong>2.4 GHz</strong> Wi-Fi 网络，或 2.4 GHz 与 5 GHz 使用同一个名称的双频网络。ESP32-S3 没有</li></ul>
 <p>5 GHz 射频。</p>
-<ul><li>Radar Base 固件 0.9.1 或更高版本（<a href="../">在浏览器中安装</a>）。</li></ul>
+<ul><li>Radar Base 固件 0.9.1 或更高版本（<a href="/app/">在浏览器中安装</a>）。</li></ul>
 <h2 id="设置步骤">设置步骤</h2>
 <ol><li>连接 Wi-Fi：打开 Radar Base 应用（通过 USB，或板子的热点），设备设置，Wi-Fi。</li><li>在设备设置的“智能家居”中：填入代理地址、端口、用户名和密码，然后打开 MQTT。</li><li>在 Home Assistant 中打开“设置 → 设备与服务 → MQTT”。<strong>Kymopsis Radar Base</strong> 已在其中，实体齐全。 无需其他配置。</li></ol>
 <h2 id="实体">实体</h2>
@@ -25,6 +27,5 @@
 <h2 id="故障排除">故障排除</h2>
 <div class="tw"><table><thead><tr><th>问题</th><th>处理方法</th></tr></thead><tbody><tr><td>设备没有出现</td><td>查看板子的“智能家居”页面：必须显示已连接。检查代理中的用户名和密码。</td></tr><tr><td>板子无法连接 Wi-Fi</td><td>使用 2.4 GHz 网络，或使用同一名称的双频网络；仅 5 GHz 的网络无法使用。</td></tr><tr><td><code>kymradar.local</code> 打不开</td><td>该电脑上的 VPN 或代理可能会接管 <code>.local</code> 名称；请关闭它，或让 <code>.local</code> 直连，也可以直接打开板子的 IP 地址。</td></tr><tr><td>距离显示为英尺</td><td>Home Assistant 使用你设置的单位制：设置 → 系统 → 通用 → 单位制：公制。</td></tr></tbody></table></div>
 <p>批量采购、预刷固件模块或定制固件： <a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=docs&amp;utm_campaign=radar-base">Kymopsis B2B</a></p></main></div>
-<footer><span>© Kymopsis</span><span>无需云端。雷达数据只留在你自己的设备上。</span><a href="https://kymopsis.com">kymopsis.com</a></footer>
-<script>try{localStorage.setItem('kym.lang','zh-CN')}catch(e){}</script>
+<footer><span>© Kymopsis</span><span>无需云端。雷达数据只留在你自己的设备上。</span><a href="https://kymopsis.com/?utm_source=radar-site&amp;utm_medium=footer">kymopsis.com</a><a href="https://kymopsis.com/b2b/?utm_source=radar-site&amp;utm_medium=footer">B2B</a></footer>
 </body></html>
