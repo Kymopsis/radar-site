@@ -13,6 +13,7 @@
 <p>Ce guide vous mène de la boîte aux résultats radar en direct en 15 minutes environ.</p>
 <h2 id="ce-qu-il-vous-faut">Ce qu'il vous faut</h2>
 <ul><li>Le contrôleur Radar Base (carte ESP32-S3) et le module radar 60 GHz sur sa carte porteuse</li><li>10 fils volants (femelle-femelle) - inclus dans le kit</li><li>Deux câbles USB : un pour Radar Base, un pour alimenter la carte porteuse du radar</li><li>Un ordinateur avec Chrome ou Edge (Windows, macOS, Linux ou ChromeOS)</li></ul>
+<figure><img src="../img/radar-board-photo.webp" alt="La carte radar 60 GHz à antenne PCB (2T2R, 25 × 31,5 mm)." width="900" height="506" loading="lazy" decoding="async"><figcaption>La carte radar 60 GHz à antenne PCB (2T2R, 25 × 31,5 mm).</figcaption></figure>
 <h2 id="1-préparer-la-carte-porteuse-du-radar">1. Préparer la carte porteuse du radar</h2>
 <p>Retirez tous les cavaliers de l'embase série de la carte (J9) et de l'embase de démarrage P19 / GND / P12. Sinon, la puce USB-série de la carte entre en concurrence avec Radar Base sur les mêmes fils.</p>
 <h2 id="2-câbler">2. Câbler</h2>
@@ -44,6 +45,7 @@
 </g></svg>
 
 <div class="tw"><table><thead><tr><th>Broche de Radar Base</th><th>Repère de la carte du radar</th><th>Rôle</th></tr></thead><tbody><tr><td>GND</td><td>GND</td><td>Masse commune (à connecter en premier)</td></tr><tr><td>GPIO17</td><td>RX0</td><td>Commandes vers l'appli radar</td></tr><tr><td>GPIO18</td><td>TX0</td><td>Résultats de l'appli radar</td></tr><tr><td>GPIO15</td><td>RX1</td><td>Chargement des applis dans le radar</td></tr><tr><td>GPIO16</td><td>TX1</td><td>Réponses pendant le chargement</td></tr><tr><td>GPIO4</td><td>RST</td><td>Réinitialisation du radar</td></tr><tr><td>GPIO5</td><td>P12</td><td>Sélection du démarrage (aussi sélection des données)</td></tr><tr><td>GPIO6</td><td>P19</td><td>Sélection du démarrage</td></tr><tr><td>GPIO12</td><td>SPI CLK</td><td>Horloge des données brutes (usage données brutes uniquement)</td></tr><tr><td>GPIO11</td><td>SPI MOSI</td><td>Données brutes (n'utilisez pas MISO)</td></tr></tbody></table></div>
+<figure><img src="../img/radar-base-bench-photo.webp" alt="Un Radar Base sur l’établi : le radar sur sa carte d’interface, câblé au contrôleur ESP32-S3." width="700" height="720" loading="lazy" decoding="async"><figcaption>Un Radar Base sur l’établi : le radar sur sa carte d’interface, câblé au contrôleur ESP32-S3.</figcaption></figure>
 <p>Le radar est alimenté par sa propre carte porteuse (il consomme jusqu'à 600 mA environ). Ne l'alimentez jamais depuis la broche 3V3 de la carte du contrôleur.</p>
 <h2 id="3-allumer-dans-le-bon-ordre">3. Allumer dans le bon ordre</h2>
 <ol><li>Branchez le port du contrôleur marqué <strong>USB</strong> à votre ordinateur. (Le port marqué UART ne sert qu'à mettre à jour le firmware du contrôleur lui-même.)</li><li>Alimentez ensuite la carte porteuse du radar.</li></ol>

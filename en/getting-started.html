@@ -13,6 +13,7 @@
 <p>This guide takes you from the box to live radar results in about 15 minutes.</p>
 <h2 id="what-you-need">What you need</h2>
 <ul><li>Radar Base controller (ESP32-S3 board) and the 60 GHz radar module on its carrier board</li><li>10 jumper wires (female to female) - included in the kit</li><li>Two USB cables: one for Radar Base, one to power the radar carrier</li><li>A computer with Chrome or Edge (Windows, macOS, Linux or ChromeOS)</li></ul>
+<figure><img src="../img/radar-board-photo.webp" alt="The 60 GHz PCB-antenna radar board (2T2R, 25 × 31.5 mm)." width="900" height="506" loading="lazy" decoding="async"><figcaption>The 60 GHz PCB-antenna radar board (2T2R, 25 × 31.5 mm).</figcaption></figure>
 <h2 id="1-prepare-the-radar-carrier">1. Prepare the radar carrier</h2>
 <p>Remove all jumper caps from the carrier's serial header (J9) and from the P19 / GND / P12 boot header. Otherwise the carrier's own USB-serial chip competes with Radar Base on the same wires.</p>
 <h2 id="2-wire-it">2. Wire it</h2>
@@ -44,6 +45,7 @@
 </g></svg>
 
 <div class="tw"><table><thead><tr><th>Radar Base pin</th><th>Radar carrier label</th><th>Purpose</th></tr></thead><tbody><tr><td>GND</td><td>GND</td><td>Common ground (connect first)</td></tr><tr><td>GPIO17</td><td>RX0</td><td>Commands to the radar app</td></tr><tr><td>GPIO18</td><td>TX0</td><td>Results from the radar app</td></tr><tr><td>GPIO15</td><td>RX1</td><td>Loading apps into the radar</td></tr><tr><td>GPIO16</td><td>TX1</td><td>Replies while loading</td></tr><tr><td>GPIO4</td><td>RST</td><td>Radar reset</td></tr><tr><td>GPIO5</td><td>P12</td><td>Boot select (also data select)</td></tr><tr><td>GPIO6</td><td>P19</td><td>Boot select</td></tr><tr><td>GPIO12</td><td>SPI CLK</td><td>Raw data clock (raw-data use only)</td></tr><tr><td>GPIO11</td><td>SPI MOSI</td><td>Raw data (do not use MISO)</td></tr></tbody></table></div>
+<figure><img src="../img/radar-base-bench-photo.webp" alt="A Radar Base on the bench: the radar on its interface board, wired to the ESP32-S3 controller." width="700" height="720" loading="lazy" decoding="async"><figcaption>A Radar Base on the bench: the radar on its interface board, wired to the ESP32-S3 controller.</figcaption></figure>
 <p>The radar is powered by its own carrier (it draws up to about 600 mA). Never power it from the 3V3 pin of the controller board.</p>
 <h2 id="3-power-up-in-the-right-order">3. Power up in the right order</h2>
 <ol><li>Plug the controller's port marked <strong>USB</strong> into your computer. (The port marked UART is only for updating the controller's own firmware.)</li><li>Then power the radar carrier.</li></ol>

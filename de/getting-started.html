@@ -13,6 +13,7 @@
 <p>Diese Anleitung führt Sie in etwa 15 Minuten vom Karton zu Live-Radarergebnissen.</p>
 <h2 id="was-sie-brauchen">Was Sie brauchen</h2>
 <ul><li>Radar-Base-Controller (ESP32-S3-Board) und das 60-GHz-Radarmodul auf seinem Trägerboard</li><li>10 Steckbrücken (Buchse auf Buchse) - im Kit enthalten</li><li>Zwei USB-Kabel: eines für Radar Base, eines für die Stromversorgung des Radar-Trägers</li><li>Einen Computer mit Chrome oder Edge (Windows, macOS, Linux oder ChromeOS)</li></ul>
+<figure><img src="../img/radar-board-photo.webp" alt="Die 60-GHz-Radarplatine mit PCB-Antenne (2T2R, 25 × 31,5 mm)." width="900" height="506" loading="lazy" decoding="async"><figcaption>Die 60-GHz-Radarplatine mit PCB-Antenne (2T2R, 25 × 31,5 mm).</figcaption></figure>
 <h2 id="1-radar-träger-vorbereiten">1. Radar-Träger vorbereiten</h2>
 <p>Entfernen Sie alle Jumper-Kappen von der seriellen Stiftleiste (J9) des Trägers und von der Boot-Stiftleiste P19 / GND / P12. Sonst konkurriert der USB-Seriell-Chip des Trägers mit Radar Base auf denselben Leitungen.</p>
 <h2 id="2-verdrahten">2. Verdrahten</h2>
@@ -44,6 +45,7 @@
 </g></svg>
 
 <div class="tw"><table><thead><tr><th>Radar-Base-Pin</th><th>Bezeichnung am Radar-Träger</th><th>Zweck</th></tr></thead><tbody><tr><td>GND</td><td>GND</td><td>Gemeinsame Masse (zuerst verbinden)</td></tr><tr><td>GPIO17</td><td>RX0</td><td>Befehle an die Radar-App</td></tr><tr><td>GPIO18</td><td>TX0</td><td>Ergebnisse der Radar-App</td></tr><tr><td>GPIO15</td><td>RX1</td><td>Apps ins Radar laden</td></tr><tr><td>GPIO16</td><td>TX1</td><td>Antworten beim Laden</td></tr><tr><td>GPIO4</td><td>RST</td><td>Radar-Reset</td></tr><tr><td>GPIO5</td><td>P12</td><td>Boot-Auswahl (auch Datenauswahl)</td></tr><tr><td>GPIO6</td><td>P19</td><td>Boot-Auswahl</td></tr><tr><td>GPIO12</td><td>SPI CLK</td><td>Takt für Rohdaten (nur für Rohdaten)</td></tr><tr><td>GPIO11</td><td>SPI MOSI</td><td>Rohdaten (MISO nicht verwenden)</td></tr></tbody></table></div>
+<figure><img src="../img/radar-base-bench-photo.webp" alt="Ein Radar Base auf dem Tisch: das Radar auf seiner Interface-Platine, verdrahtet mit dem ESP32-S3-Controller." width="700" height="720" loading="lazy" decoding="async"><figcaption>Ein Radar Base auf dem Tisch: das Radar auf seiner Interface-Platine, verdrahtet mit dem ESP32-S3-Controller.</figcaption></figure>
 <p>Das Radar wird über seinen eigenen Träger versorgt (es zieht bis zu etwa 600 mA). Versorgen Sie es nie über den 3V3-Pin des Controller-Boards.</p>
 <h2 id="3-in-der-richtigen-reihenfolge-einschalten">3. In der richtigen Reihenfolge einschalten</h2>
 <ol><li>Stecken Sie den mit <strong>USB</strong> beschrifteten Port des Controllers in Ihren Computer. (Der mit UART beschriftete Port dient nur zum Aktualisieren der eigenen Firmware des Controllers.)</li><li>Versorgen Sie danach den Radar-Träger mit Strom.</li></ol>

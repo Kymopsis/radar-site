@@ -13,6 +13,7 @@
 <p>本指南带你从开箱到看到实时雷达结果，大约 15 分钟。</p>
 <h2 id="你需要准备">你需要准备</h2>
 <ul><li>Radar Base 控制器（ESP32-S3 板）和装在载板上的 60 GHz 雷达模块</li><li>10 根杜邦线（母对母）- 套件中已附带</li><li>两根 USB 线：一根接 Radar Base，一根给雷达载板供电</li><li>一台装有 Chrome 或 Edge 的电脑（Windows、macOS、Linux 或 ChromeOS）</li></ul>
+<figure><img src="../img/radar-board-photo.webp" alt="60 GHz PCB 天线雷达板（2T2R，25 × 31.5 mm）。" width="900" height="506" loading="lazy" decoding="async"><figcaption>60 GHz PCB 天线雷达板（2T2R，25 × 31.5 mm）。</figcaption></figure>
 <h2 id="1-准备雷达载板">1. 准备雷达载板</h2>
 <p>取下载板串口排针（J9）和 P19 / GND / P12 启动排针上的所有跳线帽。 否则载板自带的 USB 串口芯片会和 Radar Base 抢用同一组导线。</p>
 <h2 id="2-接线">2. 接线</h2>
@@ -44,6 +45,7 @@
 </g></svg>
 
 <div class="tw"><table><thead><tr><th>Radar Base 引脚</th><th>雷达载板标签</th><th>用途</th></tr></thead><tbody><tr><td>GND</td><td>GND</td><td>公共地（先接）</td></tr><tr><td>GPIO17</td><td>RX0</td><td>向雷达应用发送命令</td></tr><tr><td>GPIO18</td><td>TX0</td><td>接收雷达应用的结果</td></tr><tr><td>GPIO15</td><td>RX1</td><td>向雷达加载应用</td></tr><tr><td>GPIO16</td><td>TX1</td><td>加载时的回复</td></tr><tr><td>GPIO4</td><td>RST</td><td>雷达复位</td></tr><tr><td>GPIO5</td><td>P12</td><td>启动选择（也用于数据选择）</td></tr><tr><td>GPIO6</td><td>P19</td><td>启动选择</td></tr><tr><td>GPIO12</td><td>SPI CLK</td><td>原始数据时钟（仅原始数据用）</td></tr><tr><td>GPIO11</td><td>SPI MOSI</td><td>原始数据（不要用 MISO）</td></tr></tbody></table></div>
+<figure><img src="../img/radar-base-bench-photo.webp" alt="桌面上的 Radar Base：雷达装在接口板上，接线到 ESP32-S3 控制板。" width="700" height="720" loading="lazy" decoding="async"><figcaption>桌面上的 Radar Base：雷达装在接口板上，接线到 ESP32-S3 控制板。</figcaption></figure>
 <p>雷达由它自己的载板供电（最大约 600 mA）。千万不要从控制板的 3V3 引脚给它供电。</p>
 <h2 id="3-按正确顺序上电">3. 按正确顺序上电</h2>
 <ol><li>把控制器上标有 <strong>USB</strong> 的端口接到电脑。（标有 UART 的端口只用于更新控制器自身的固件。）</li><li>然后再给雷达载板供电。</li></ol>
