@@ -1,0 +1,32 @@
+# Kymopsis radar guides and browser tools
+
+> Guides and browser tools for Kymopsis radar development kits: the 60 GHz Radar Base and the 80 GHz radar level sensor. Runs in your browser, no cloud. This site belongs to Kymopsis (https://kymopsis.com), which sells the kits.
+
+## Browser tools
+- [Radar Base web app](https://radar.kymopsis.com/app/): live presence, gesture and breathing data from the 60 GHz Radar Base over USB, firmware install and settings.
+- [80 GHz radar level sensor tool](https://radar.kymopsis.com/level/): read and configure the level sensor over USB (UART or RS-485 Modbus RTU).
+
+## Guides (English)
+- [80 GHz radar level sensor](https://radar.kymopsis.com/en/level-sensor.html): Kymopsis 80 GHz radar level sensor kit: versions, specs, wiring for 3.3 V UART and RS-485 Modbus RTU, and the free tools.
+- [Using the level sensor tool](https://radar.kymopsis.com/en/level-tool.html): How to use the Kymopsis level sensor browser tool: connect over UART or RS-485, set range and blind zone, learn false echoes, read Modbus registers and export CSV.
+- [Getting started](https://radar.kymopsis.com/en/getting-started.html)
+- [Use it over USB in the browser](https://radar.kymopsis.com/en/usb.html)
+- [Put Radar Base on your home Wi-Fi](https://radar.kymopsis.com/en/wifi.html)
+- [Hotspot fallback](https://radar.kymopsis.com/en/hotspot.html)
+- [Home Assistant](https://radar.kymopsis.com/en/home-assistant.html)
+- [ESPHome](https://radar.kymopsis.com/en/esphome.html)
+- [Raw data and your own algorithms](https://radar.kymopsis.com/en/raw-data.html)
+- [JSON results and API](https://radar.kymopsis.com/en/json-api.html)
+- [Dev-kit radar flashing module](https://radar.kymopsis.com/en/devkit-flashing.html)
+- [Downloads](https://radar.kymopsis.com/en/downloads.html)
+- [FAQ and troubleshooting](https://radar.kymopsis.com/en/faq.html)
+
+## Languages
+Every guide is also published in: 简体中文 (https://radar.kymopsis.com/zh-CN/index.html), 繁體中文 (https://radar.kymopsis.com/zh-TW/index.html), 日本語 (https://radar.kymopsis.com/ja/index.html), 한국어 (https://radar.kymopsis.com/ko/index.html), Deutsch (https://radar.kymopsis.com/de/index.html), Français (https://radar.kymopsis.com/fr/index.html), Español (https://radar.kymopsis.com/es/index.html), Português (https://radar.kymopsis.com/pt/index.html), Italiano (https://radar.kymopsis.com/it/index.html), Русский (https://radar.kymopsis.com/ru/index.html).
+
+## Products and related pages
+- [80 GHz radar level sensor development kit](https://kymopsis.com/product/80-ghz-radar-level-sensor-development-kit/)
+- [60 GHz ceiling presence radar development kit](https://kymopsis.com/product/60ghz-ceiling-presence-radar-development-kit/)
+- [Free RF and radar calculators](https://kymopsis.com/tools/)
+- [Kymopsis llms.txt](https://kymopsis.com/llms.txt)
+- The kits are development kits for engineering and laboratory use, not certified consumer devices and not medical devices.
