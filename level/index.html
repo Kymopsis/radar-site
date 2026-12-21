@@ -320,7 +320,7 @@ function addDist(d,extra){if(d===undefined||!isFinite(d))return;$("dist").textCo
  rec.push([new Date().toISOString(),d.toFixed(4)].concat(extra?extra.map(x=>x===undefined?"":x.toFixed(4)):[]));
  const n=hist.length,mean=hist.reduce((a,b)=>a+b,0)/n,sd=Math.sqrt(hist.reduce((a,b)=>a+(b-mean)**2,0)/n);
  $("sMin").textContent=Math.min(...hist).toFixed(3)+" m";$("sMax").textContent=Math.max(...hist).toFixed(3)+" m";$("sMean").textContent=mean.toFixed(3)+" m";$("sStd").textContent=(sd*1000).toFixed(1)+" mm";$("sN").textContent=n;drawTrend()}
-function setupCanvas(c){const r=window.devicePixelRatio||1,w=c.clientWidth,h=+c.getAttribute("height");c.width=w*r;c.height=h*r;c.style.height=h+"px";const x=c.getContext("2d");x.setTransform(r,0,0,r,0,0);return {x,w,h}}
+function setupCanvas(c){const r=window.devicePixelRatio||1,w=c.clientWidth;if(!c.dataset.h)c.dataset.h=c.getAttribute("height");const h=+c.dataset.h;c.width=w*r;c.height=h*r;c.style.height=h+"px";const x=c.getContext("2d");x.setTransform(r,0,0,r,0,0);return {x,w,h}}
 function axes(g,x0,x1,y0,y1,xl,yl,fmtY){const {x,w,h}=g,L=62,R=14,Tp=8,B=32;x.clearRect(0,0,w,h);x.font="12px Inter,system-ui,sans-serif";x.strokeStyle="#e2e8f0";x.fillStyle="#64748b";x.lineWidth=1;
  const span=x1-x0,raw=span/(w<500?5:10),mag=Math.pow(10,Math.floor(Math.log10(raw))),st=[1,2,2.5,5,10].map(k=>k*mag).find(k=>k>=raw);
  for(let v=Math.ceil(x0/st)*st;v<=x1+1e-9;v+=st){const X=L+(w-L-R)*(v-x0)/span;x.beginPath();x.moveTo(X,Tp);x.lineTo(X,h-B);x.stroke();x.textAlign="center";x.fillText(+v.toFixed(2),X,h-B+15)}
