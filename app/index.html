@@ -101,9 +101,9 @@ input[type=range]{width:100%;accent-color:var(--blue)}
 .hosted .task{flex-direction:column;gap:10px}.hosted .task[disabled]{opacity:.65;cursor:default}
 .hosted .guides{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-weight:600;color:var(--blue);text-decoration:none}
 .hfoot{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:13px;color:var(--sub)}.hfoot a{color:var(--sub)}
-</style></head><body>
+</style><style>.brand a{display:flex;align-items:center;color:inherit;text-decoration:none}.brand a:hover{text-decoration:none}</style></head><body>
 <header class="top"><div class="in">
- <a class="brand" id="brand" href="/" onclick="if(!HOSTED){go('home');return false}"><img src="/logo.svg" alt="Kymopsis"><span id="brandt">Radar Base</span></a>
+ <div class="brand"><a class="brand-home" href="https://kymopsis.com/?utm_source=radar-tool&amp;utm_medium=logo&amp;utm_campaign=app" title="Kymopsis.com"><img src="/logo.svg" alt="Kymopsis"></a><a class="brand-sub" id="brand" href="/" onclick="if(!HOSTED){go('home');return false}"><span id="brandt">Radar Base</span></a></div>
  <nav class="tnav" id="hs-tnav" hidden><a id="hs-nav" href="/en/index.html" data-i="nav.guides">Guides</a><a class="on" href="/app/" onclick="go('home');return false" data-i="nav.app">Presence radar</a><a href="/level/" data-i="nav.level">Level sensor tool</a></nav>
  <div class="sp"></div><a class="btn" id="hs-shop" href="https://kymopsis.com/?utm_source=radar-tool&amp;utm_medium=header&amp;utm_campaign=app" target="_blank" rel="noopener" hidden data-i="nav.shop">Shop ↗</a>
  <span class="chip" id="conn"><span class="dot" id="cdot"></span><span id="ctext" data-i="conn.wait">Connecting…</span></span>
